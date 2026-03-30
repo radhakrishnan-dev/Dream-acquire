@@ -1,0 +1,1 @@
+UPDATE public.site_settings SET theme_preset = 'black-gold', primary_color = '#b8860b', secondary_color = '#0a0a0a', accent_color = '#d4af37';
